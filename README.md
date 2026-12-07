@@ -21,3 +21,15 @@ Las fotos y los datos se procesan en el navegador, no se envían a un servidor n
 GitHub Pages sirve la rama `main`, carpeta raíz `/`. Los cambios publicados en esa rama actualizan la página.
 
 Los logos y materiales de marca pertenecen a sus titulares. Las licencias de las fuentes están en `assets/fonts/`.
+
+
+## Evento navideño · 13 de diciembre de 2026
+
+La pestaña «Evento 13 dic.» usa los dos diseños de asistencia suministrados, con sus títulos y QR originales. Genera la confirmación y el recordatorio «Nos vemos mañana» con Poppins, nombre del cliente, número de acompañantes, nombre y teléfono del asesor.
+
+La fecha del evento es fija. El lugar determina la hora en Perú:
+
+- Edificio Nasya II (oficina): 8:30 a. m.
+- La Morada, Uchumayo: 9:30 a. m.
+
+El QR no es generado ni reemplazado: se conserva el de la imagen original y dirige a la página de La Morada. Los datos del invitado no se incluyen en él. Los textos de ejemplo se cubren únicamente dentro de sus áreas variables, sin tocar el QR, los logos o la ilustración.
